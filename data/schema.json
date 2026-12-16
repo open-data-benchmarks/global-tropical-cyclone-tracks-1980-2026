@@ -1,0 +1,58 @@
+{
+  "repo": "global-tropical-cyclone-tracks-1980-2026",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "global_tropical_cyclone_tracks_1980_2026.parquet",
+      "rows": 304496,
+      "bytes": 1872367,
+      "columns": [
+        {
+          "column": "风暴编号",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "年份",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "名称",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "洋区",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "时间",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "纬度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "经度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "性质",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "最大风速",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "中心气压",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "距陆地",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
